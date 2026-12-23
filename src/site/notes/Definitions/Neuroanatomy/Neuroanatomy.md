@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/definitions/neuroanatomy/neuroanatomy/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/definitions/neuroanatomy/neuroanatomy/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
 This folder in [[Definitions/Definitions\|Definitions]] will define what is the #PainMatrix  and regions if the brain relevant to [[Definitions/The Mind/Sentience\|Sentience]] and [[Definitions/The Mind/Consiousness\|Consiousness]]. 

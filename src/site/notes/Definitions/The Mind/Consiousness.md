@@ -31,4 +31,4 @@ Scientists determine the presence and degree of consciousness through clinical, 
 ##### <span style="color:#4b93ad;">3. Developmental & Evolutionary;</span>
 _Does the organism possess the matured brain connections (such as #thalamocortical pathways) and evolutionary complexity needed to generate a unified conscious state?
 
-dg-publish
+
